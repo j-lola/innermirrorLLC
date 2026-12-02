@@ -1,6 +1,6 @@
 export const CIRCLE_INTRO = [
   "The Inner Mirror Circle is an in-person community created for women ages 25–50, and open to any woman who feels called to join.",
-  "This is a space for guided reflection, meaningful connection, and aligned action—so you can keep building a life that feels like yours, without losing yourself in the process.",
+  "This is a space for guided reflection, meaningful connection, and aligned action, so you can keep building a life that feels like yours, without losing yourself in the process.",
 ] as const;
 
 export const CIRCLE_SEASONS = ["Spring Circle", "Summer Circle", "Fall/Winter Circle"] as const;
