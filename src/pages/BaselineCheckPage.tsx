@@ -13,7 +13,7 @@ const inputClass =
 const labelClass = "block text-[12px] font-semibold uppercase tracking-[0.12em] text-sage";
 
 const inside = [
-  "A short self-check to see where you are right now — and how far you’ve drifted from your baseline",
+  "A short self-check to see where you are right now and how far you’ve drifted from your baseline",
   "Reflection prompts to help you spot the patterns you keep repeating",
   "One small, practical step to start coming back to yourself this week",
 ];
@@ -62,7 +62,7 @@ export function BaselineCheckPage() {
             </h1>
             <p className="mb-8 max-w-[46ch] text-lg leading-relaxed text-stone">
               Before you can change a pattern, you have to see it. This free check helps you pause, look in the inner
-              mirror, and notice where you are — so you can find your way back to yourself.
+              mirror, and notice where you are, so you can find your way back to yourself.
             </p>
             <p className="mb-4 font-display text-xs font-semibold uppercase tracking-[0.14em] text-sage">What’s inside</p>
             <ul className="space-y-3">
