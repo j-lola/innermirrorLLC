@@ -33,11 +33,19 @@ export const DISCOVERY_SEO = {
   path: "/discovery",
 } as const;
 
+export const BASELINE_SEO = {
+  title: "Free Baseline Check | Inner Mirror Coaching",
+  description:
+    "Take the free Baseline Check from Dr. Jejelola Owotomo, author of Return To Baseline. See where you are, spot your patterns, and start coming back to yourself.",
+  path: "/baseline-check",
+} as const;
+
 export const PRERENDER_ROUTES = [
   "/",
   "/about",
   "/discovery",
   "/circle",
+  "/baseline-check",
   "/privacy",
   "/terms",
   "/disclaimer",
@@ -92,6 +100,7 @@ export function getSeoForPath(pathname: string): SeoInput {
   if (path === CIRCLE_SEO.path) return CIRCLE_SEO;
   if (path === ABOUT_SEO.path) return ABOUT_SEO;
   if (path === DISCOVERY_SEO.path) return DISCOVERY_SEO;
+  if (path === BASELINE_SEO.path) return BASELINE_SEO;
 
   const legal = LEGAL_DOCS.find((doc) => LEGAL_PATHS[doc.slug] === path);
   if (legal) {

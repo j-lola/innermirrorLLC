@@ -9,6 +9,7 @@ const links = [
   { to: "/#coaching", label: "Coaching" },
   { to: "/#book", label: "Book" },
   { to: "/circle", label: "Circle" },
+  { to: "/baseline-check", label: "Free Baseline Check" },
 ] as const;
 
 export function Navbar() {

@@ -5,6 +5,7 @@ import { HomePage } from "./pages/HomePage";
 import { PrivacyPolicy } from "./pages/PrivacyPolicy";
 import { TermsOfService } from "./pages/TermsOfService";
 import { Disclaimer } from "./pages/Disclaimer";
+import { BaselineCheckPage } from "./pages/BaselineCheckPage";
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -26,6 +27,7 @@ export default function App() {
         <Route path="/about" element={<HomePage />} />
         <Route path="/discovery" element={<HomePage />} />
         <Route path="/circle" element={<CirclePage />} />
+        <Route path="/baseline-check" element={<BaselineCheckPage />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<TermsOfService />} />
         <Route path="/disclaimer" element={<Disclaimer />} />
