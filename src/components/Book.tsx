@@ -40,7 +40,7 @@ export function Book() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-6 max-w-[480px] text-[16.5px] leading-relaxed text-ink/70">
-                <span className="italic">Return To Baseline: A Guide Back To Yourself</span> is the companion to this work — a memoir and
+                <span className="italic">Return To Baseline: A Guide Back To Yourself</span> is the companion to this work, a memoir and
                 guide for the woman who lost herself, and the self that&apos;s been waiting at the top all along.
               </p>
             </Reveal>
