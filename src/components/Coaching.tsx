@@ -19,7 +19,7 @@ const offerings = [
   },
   {
     title: "1:1 Session",
-    description: "For when you want focused support at your own pace — one session, your agenda, no program required.",
+    description: "For when you want focused support at your own pace: one session, your agenda, no program required.",
     features: ["60-minute session, virtual", "A safe, supportive coaching space", "Paced to your season of life", "No ongoing commitment"],
     price: "$100",
     priceDetail: "/ session",
@@ -27,7 +27,7 @@ const offerings = [
   },
   {
     title: "12-Week Program",
-    description: "A structured journey from self-doubt back to self-recognition — three deliberate phases over twelve weeks.",
+    description: "A structured journey from self-doubt back to self-recognition in three deliberate phases over twelve weeks.",
     features: [
       "12 individual sessions (60 min)",
       "Phase 1 — Unlearn: naming the roles you've outgrown",
