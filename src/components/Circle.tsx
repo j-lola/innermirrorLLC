@@ -31,7 +31,7 @@ export function Circle() {
           <div className="mt-5 max-w-[58ch] space-y-4 text-[16.5px] leading-relaxed text-bone/80">
             <p>The Inner Mirror Circle is an in-person community created for women ages 25–50, and open to any woman who feels called to join.</p>
             <p>
-              This is a space for guided reflection, meaningful connection, and aligned action—so you can keep building a
+              This is a space for guided reflection, meaningful connection, and aligned action, so you can keep building a
               life that feels like yours, without losing yourself in the process.
             </p>
           </div>
