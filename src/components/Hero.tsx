@@ -50,7 +50,7 @@ export function Hero() {
 
       <Container className="relative z-10">
         <h1 className="mb-5 max-w-[22ch] font-serif text-[clamp(2.75rem,7.2vw,6rem)] font-medium leading-[1.02] tracking-tight">
-          Break the Patterns Holding You Back — Find Your Way Back to <span className="italic text-gold">Yourself</span>
+          Break the Patterns Holding You Back. Find Your Way Back to <span className="italic text-gold">Yourself</span>
         </h1>
 
         <p className="mb-4 max-w-[40ch] font-display text-[17px] font-semibold leading-snug text-forest/90">
@@ -58,7 +58,7 @@ export function Hero() {
         </p>
 
         <p className="mb-11 max-w-[440px] text-lg leading-relaxed text-stone">
-          A safe space for self-discovery — helping you see yourself clearly in the inner mirror and reconnect with who you truly are.
+          A safe space for self-discovery, helping you see yourself clearly in the inner mirror and reconnect with who you truly are.
         </p>
 
         <div className="flex flex-wrap items-center gap-4">
