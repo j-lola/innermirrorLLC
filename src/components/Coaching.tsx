@@ -55,7 +55,7 @@ const approach = [
   },
   {
     title: "A safe, judgment-free space",
-    body: "Bring your real thoughts, no assumptions. No shame, no pressure—just honest exploration and growth.",
+    body: "Bring your real thoughts, no assumptions. No shame, no pressure, just honest exploration and growth.",
   },
 ] as const;
 
