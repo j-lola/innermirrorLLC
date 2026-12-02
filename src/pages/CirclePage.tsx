@@ -51,7 +51,7 @@ export function CirclePage() {
               <div>
                 <Reveal>
                   <h1 className="max-w-[18ch] font-serif text-[clamp(2.2rem,5vw,4rem)] font-medium leading-[1.06] tracking-tight text-circle-plum">
-                    The Inner Mirror Circle — A Community for People Ready to Change the Pattern
+                    The Inner Mirror Circle: A Community for People Ready to Change the Pattern
                   </h1>
                 </Reveal>
                 <Reveal delay={0.06}>
