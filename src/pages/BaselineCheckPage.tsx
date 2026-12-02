@@ -56,7 +56,7 @@ export function BaselineCheckPage() {
 
         <Container className="relative z-10 grid gap-14 lg:grid-cols-[1.1fr_1fr] lg:items-start">
           <Reveal>
-            <Eyebrow>Free · Inspired by Return To Baseline</Eyebrow>
+            <Eyebrow> Inspired by Return To Baseline</Eyebrow>
             <h1 className="mb-6 max-w-[16ch] font-serif text-[clamp(2.5rem,6vw,4.75rem)] font-medium leading-[1.04] tracking-tight">
               Your Free <span className="italic text-gold">Baseline</span> Check
             </h1>
