@@ -43,10 +43,10 @@ const offerings = [
 const approach = [
   {
     title: "A true partnership",
-    body: "This is a collaborative coaching relationship—we move forward together.",
+    body: "This is a collaborative coaching relationship. We move forward together.",
   },
   {
-    title: "I’m your co-pilot",
+    title: "I am your co-pilot",
     body: "You stay in the driver’s seat; I support your direction, decisions, and momentum.",
   },
   {
@@ -55,7 +55,7 @@ const approach = [
   },
   {
     title: "A safe, judgment-free space",
-    body: "Bring your real thoughts—no assumptions, no shame, no pressure—just honest exploration and growth.",
+    body: "Bring your real thoughts, no assumptions. No shame, no pressure—just honest exploration and growth.",
   },
 ] as const;
 
